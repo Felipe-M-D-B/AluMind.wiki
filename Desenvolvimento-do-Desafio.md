@@ -42,9 +42,19 @@ Entretanto, caso o feedback seja:
 
 Muito provavelmente, o modelo classificará como **SPAM** e o feedback deve ser descartado.
 
-## Conclusão
+## Funcionalidade Extra: Respostas Personalizadas para Feedbacks
 
-Esse processo visa não apenas entender o sentimento dos usuários em relação ao AluMind, mas também capturar suas sugestões. Utilizar LLMs para essa tarefa permite que o processo seja escalável e automatizado, otimizando o desenvolvimento.
+Foi desenvolvida uma funcionalidade extra para gerar respostas personalizadas aos feedbacks dos usuários, utilizando o modelo LLM. Esta funcionalidade analisa o sentimento identificado em cada feedback (positivo, negativo, neutro) e considera as sugestões de melhorias oferecidas para criar uma mensagem de retorno apropriada. 
+
+Por exemplo, um feedback positivo que sugere melhorias na usabilidade do perfil do usuário pode receber uma resposta automática de agradecimento, com uma menção específica de que a sugestão será considerada para futuras atualizações.
+
+
+## Links para Documentação das Camadas do Projeto
+
+- **Controller**: [Detalhes sobre a camada Controller](https://example.com/controller) - Explicação sobre a implementação das rotas e endpoints para manipulação de feedbacks e resposta aos usuários.
+- **Service**: [Documentação da camada Service](https://example.com/service) - Informações sobre a lógica de negócios e o uso do modelo de LLM para classificação e resposta de feedbacks.
+- **Repository/Banco de Dados**: [Guia da camada Repository e Banco de Dados](https://example.com/repository) - Descrição da camada de persistência, incluindo as configurações de acesso ao banco de dados e mapeamento das entidades.
+
 
 
 
