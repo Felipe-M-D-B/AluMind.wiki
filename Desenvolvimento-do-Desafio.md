@@ -11,7 +11,7 @@ Os feedbacks dos usuários devem ser analisados e classificados de acordo com os
 - **Classificações:**
   - **POSITIVO:** Indica feedbacks com percepções favoráveis sobre o aplicativo ou suas funcionalidades.
   - **NEGATIVO:** Refere-se a feedbacks com críticas ou insatisfações expressas pelos usuários.
-  - **NEUTRO:** Feedbacks que apresentam opiniões ou observações sem um tom claramente positivo ou negativo.
+  - **INCONCLUSIVO:** Feedbacks muito confusos ou com opiniões pouco claros dificultando a interpretação.
   - **SPAM:** Feedbacks irrelevantes, agressivos ou sem contexto com a proposta de saúde mental e bem-estar do aplicativo. 
 
 - **Processamento de Feedbacks Classificados como SPAM:** 
@@ -19,7 +19,7 @@ Os feedbacks dos usuários devem ser analisados e classificados de acordo com os
 
 ## Interpretação e Segmentação de Sugestões de Funcionalidades
 
-Para os feedbacks classificados como **POSITIVO**, **NEGATIVO** ou **NEUTRO**, o modelo de LLM deve identificar possíveis sugestões de melhorias e críticas construtivas. As sugestões extraídas devem ser:
+Para os feedbacks classificados como **POSITIVO** ou **NEGATIVO** o modelo de LLM deve identificar possíveis sugestões de melhorias e críticas construtivas. As sugestões extraídas devem ser:
 
 - **Segmentadas por Funcionalidade:** Cada sugestão de melhoria deve estar associada a uma funcionalidade específica que o usuário deseja aprimorar.
 - **Identificadas por Tags:** Cada melhoria proposta deve conter uma tag, ou seja, um código que representa a melhoria de forma resumida e permite identificar rapidamente a área de aprimoramento.
@@ -44,7 +44,7 @@ Muito provavelmente, o modelo classificará como **SPAM** e o feedback deve ser 
 
 ## Funcionalidade Extra: Respostas Personalizadas para Feedbacks
 
-Foi desenvolvida uma funcionalidade extra para gerar respostas personalizadas aos feedbacks dos usuários, utilizando o modelo LLM. Esta funcionalidade analisa o sentimento identificado em cada feedback (positivo, negativo, neutro) e considera as sugestões de melhorias oferecidas para criar uma mensagem de retorno apropriada. 
+Foi desenvolvida uma funcionalidade extra para gerar respostas personalizadas aos feedbacks dos usuários, utilizando o modelo LLM. Esta funcionalidade analisa o sentimento identificado em cada feedback (positivo e negativo) e considera as sugestões de melhorias oferecidas para criar uma mensagem de retorno apropriada. 
 
 Por exemplo, um feedback positivo que sugere melhorias na usabilidade do perfil do usuário pode receber uma resposta automática de agradecimento, com uma menção específica de que a sugestão será considerada para futuras atualizações.
 
