@@ -51,9 +51,9 @@ Por exemplo, um feedback positivo que sugere melhorias na usabilidade do perfil 
 
 ## Links para Documentação das Camadas do Projeto
 
-- **Controller**: [Detalhes sobre a camada Controller](https://example.com/controller) - Explicação sobre a implementação das rotas e endpoints para manipulação de feedbacks e resposta aos usuários.
-- **Service**: [Documentação da camada Service](https://example.com/service) - Informações sobre a lógica de negócios e o uso do modelo de LLM para classificação e resposta de feedbacks.
-- **Repository/Banco de Dados**: [Guia da camada Repository e Banco de Dados](https://example.com/repository) - Descrição da camada de persistência, incluindo as configurações de acesso ao banco de dados e mapeamento das entidades.
+- **Controller**: [Detalhes sobre a camada Controller](https://github.com/FelipeMDB-UNESP/AluMind/wiki/Controller) - Explicação sobre a implementação das rotas e endpoints para manipulação de feedbacks e resposta aos usuários.
+- **Service**: [Documentação da camada Service](https://github.com/FelipeMDB-UNESP/AluMind/wiki/Service) - Informações sobre a lógica de negócios e o uso do modelo de LLM para classificação e resposta de feedbacks.
+- **Repository/Banco de Dados**: [Guia da camada Repository e Banco de Dados](https://github.com/FelipeMDB-UNESP/AluMind/wiki/Repository) - Descrição da camada de persistência, incluindo as configurações de acesso ao banco de dados e mapeamento das entidades.
 
 
 
