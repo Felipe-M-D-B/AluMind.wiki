@@ -3,12 +3,12 @@
 # Entidade `FeedbackEntity`
 
 ### Descrição
-A entidade `FeedbackEntity` representa os feedbacks fornecidos pelos usuários no sistema AluMind. Cada feedback contém um texto e uma classificação (sentimento), como POSITIVO, NEGATIVO ou NEUTRO.
+A entidade `FeedbackEntity` representa os feedbacks fornecidos pelos usuários no sistema AluMind. Cada feedback contém um texto e uma classificação (sentimento), como POSITIVO, NEGATIVO ou INCONCLUSIVO.
 
 ### Atributos
 
 - **id (Long)**: Identificador único do feedback. Este campo é gerado automaticamente pelo banco de dados.
-- **sentiment (Sentiment)**: Classificação do feedback, baseada em um `Enum` que pode ser `POSITIVO`, `NEGATIVO`, `NEUTRO` ou `SPAM`. Este campo é armazenado como uma string no banco de dados.
+- **sentiment (Sentiment)**: Classificação do feedback, baseada em um `Enum` que pode ser `POSITIVO`, `NEGATIVO`, `INCONCLUSIVO` ou `SPAM`. Este campo é armazenado como uma string no banco de dados.
 - **feedbackText (String)**: Texto do feedback fornecido pelo usuário.
 
 ### Anotações
