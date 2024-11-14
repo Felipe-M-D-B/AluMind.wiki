@@ -34,7 +34,7 @@ A integração do modelo GPT na aplicação foi realizada através da seguinte a
 
 - Utilizei a **API do Azure OpenAI** para enviar prompts e receber respostas processadas pelo modelo GPT.
 - A aplicação foi configurada para fazer chamadas à API usando a **chave de API** obtida anteriormente.
-- O modelo GPT foi utilizado para interpretar os feedbacks, classificando-os como **positivos**, **negativos**, **neutros** ou **spam** e gerando sugestões de melhorias, quando necessário.
+- O modelo GPT foi utilizado para interpretar os feedbacks, classificando-os como **positivos**, **negativos**, **inconclusivos** ou **spam** e gerando sugestões de melhorias, quando necessário.
 
 ### 5. Exemplos de Uso
 
