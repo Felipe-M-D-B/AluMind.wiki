@@ -20,7 +20,7 @@ O método `FeedbackInterpreter` recebe um objeto `FeedbackRequest` com o texto d
    - Chama o modelo de linguagem para processar o feedback e obter a resposta (classificação e sugestões de melhorias).
 
 2. **Classificação do Feedback**:
-   - Classifica o feedback como `POSITIVO`, `NEGATIVO`, `NEUTRO` ou `SPAM`. A classificação é feita com base na resposta gerada pelo modelo de IA.
+   - Classifica o feedback como `POSITIVO`, `NEGATIVO`, `INCONCLUSIVO` ou `SPAM`. A classificação é feita com base na resposta gerada pelo modelo de IA.
    - Caso o feedback seja classificado como `SPAM`, o serviço retorna uma resposta vazia sem melhorias sugeridas.
 
 3. **Persistência no Banco de Dados**:
@@ -37,7 +37,7 @@ O método `FeedbackInterpreter` recebe um objeto `FeedbackRequest` com o texto d
 Este método é responsável por construir o prompt que será enviado ao modelo de linguagem. O prompt inclui as instruções para o modelo classificar o feedback e sugerir melhorias de acordo com as classificações.
 
 ### Método: `classifyResponse`
-Este método é responsável por classificar a resposta do modelo de IA em um dos sentimentos definidos: `POSITIVO`, `NEGATIVO`, `NEUTRO`, ou `SPAM`.
+Este método é responsável por classificar a resposta do modelo de IA em um dos sentimentos definidos: `POSITIVO`, `NEGATIVO`, `INCONCLUSIVO`, ou `SPAM`.
 
 ### Método: `generateFeedbackResponse`
 Gera uma resposta personalizada para o usuário, levando em consideração o sentimento do feedback e as melhorias sugeridas. A resposta é gerada com base no texto do feedback e nas melhorias solicitadas, utilizando o modelo de IA.
